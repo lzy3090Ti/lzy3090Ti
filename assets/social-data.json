@@ -8,16 +8,16 @@
       "followers": 96,
       "approximate": false,
       "source": "https://api.bilibili.com/x/relation/stat?vmid=1785338201",
-      "updated_at": "2026-11-28T12:02:37.485Z"
+      "updated_at": "2026-11-28T20:23:38.733Z"
     },
     "douyin": {
       "name": "硬盒子和软盒子",
       "account_id": "94425926195",
       "url": "https://www.douyin.com/user/MS4wLjABAAAA3HU4TboUtHCHguxY0ZzIw46G55uOswpWQBci_sNSrqvHt80IZRpi2f940pjvtylP",
-      "followers": 1917,
+      "followers": 1916,
       "approximate": false,
       "source": "https://www.douyin.com/user/MS4wLjABAAAA3HU4TboUtHCHguxY0ZzIw46G55uOswpWQBci_sNSrqvHt80IZRpi2f940pjvtylP",
-      "updated_at": "2026-11-28T12:03:02.935Z"
+      "updated_at": "2026-11-28T20:23:45.759Z"
     }
   }
 }
