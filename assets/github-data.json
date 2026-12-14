@@ -1,7 +1,7 @@
 {
   "username": "lzy3090Ti",
   "updated_utc": "2026-12-14",
-  "original_repositories": 14,
+  "original_repositories": 15,
   "excluded_forks": 1,
   "primary_languages": [
     [
@@ -9,19 +9,15 @@
       3
     ],
     [
+      "HTML",
+      2
+    ],
+    [
       "C#",
       1
     ],
     [
-      "CSS",
-      1
-    ],
-    [
       "Dart",
-      1
-    ],
-    [
-      "HTML",
       1
     ],
     [
@@ -34,6 +30,10 @@
     ],
     [
       "TypeScript",
+      1
+    ],
+    [
+      "Vue",
       1
     ]
   ],
@@ -144,11 +144,11 @@
     },
     {
       "date": "2026-12-13",
-      "events": 1
+      "events": 3
     },
     {
       "date": "2026-12-14",
-      "events": 0
+      "events": 4
     }
   ],
   "source": "Official GitHub REST API; recent public events are limited to the latest 300."
