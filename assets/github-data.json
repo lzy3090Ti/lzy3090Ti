@@ -152,7 +152,7 @@
     },
     {
       "date": "2026-12-27",
-      "events": 1
+      "events": 3
     }
   ],
   "source": "Official GitHub REST API; recent public events are limited to the latest 300."
