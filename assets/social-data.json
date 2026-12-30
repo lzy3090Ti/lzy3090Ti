@@ -8,7 +8,7 @@
       "followers": 98,
       "approximate": false,
       "source": "https://api.bilibili.com/x/relation/stat?vmid=1785338201",
-      "updated_at": "2026-12-30T10:58:48.274Z"
+      "updated_at": "2026-12-30T18:35:55.799Z"
     },
     "douyin": {
       "name": "硬盒子和软盒子",
@@ -17,7 +17,7 @@
       "followers": 1882,
       "approximate": false,
       "source": "https://www.douyin.com/user/MS4wLjABAAAA3HU4TboUtHCHguxY0ZzIw46G55uOswpWQBci_sNSrqvHt80IZRpi2f940pjvtylP",
-      "updated_at": "2026-12-30T10:58:53.401Z"
+      "updated_at": "2026-12-30T18:36:01.213Z"
     }
   }
 }
